@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Eann Gatuna, Integrated Business and Engineering, Purdue University" width="100%">
+</p>
+
 <h1 align="center">Eann Gatuna</h1>
 <h3 align="center">Integrated Business and Engineering Student (AI / Data Analytics) &middot; Purdue University</h3>
 
